@@ -1,0 +1,38 @@
+{
+  "name": "pdf-to-excel-desktop",
+  "version": "1.0.0",
+  "description": "Конвертер PDF → Excel (товары и суммы)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1",
+    "xlsx": "^0.18.5"
+  },
+  "build": {
+    "appId": "com.example.pdf-to-excel",
+    "productName": "PDF to Excel Converter",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable",
+      "icon": "icon.ico"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "renderer.js",
+      "node_modules/**/*"
+    ],
+    "asar": false
+  }
+}

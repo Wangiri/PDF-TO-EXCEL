@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>PDF → CSV → Excel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        button,
+        input {
+            margin: 10px 0;
+        }
+
+        #status {
+            margin-top: 20px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Конвертер PDF → CSV → Excel</h1>
+    <input type="file" id="fileInput" accept=".pdf" />
+    <button id="convertBtn">Конвертировать</button>
+    <div id="status"></div>
+
+    <script src="renderer.js"></script>
+</body>
+
+</html>
